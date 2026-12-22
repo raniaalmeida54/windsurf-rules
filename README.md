@@ -1,0 +1,3 @@
+# Windsurf Rules
+
+Windows reference.
