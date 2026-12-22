@@ -62,3 +62,4 @@ Adopt the workspace-root `.windsurfrules` file on day one, before writing any co
 Windsurf and Windsurf Rules are referenced here as trade names of their respective owners. Rule file formats and per-workspace behavior may differ across released builds, so verify specifics against the current product documentation.
 
 <!-- m:205a5d0c4a -->
+
